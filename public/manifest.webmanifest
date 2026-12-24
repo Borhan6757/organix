@@ -1,0 +1,10 @@
+{
+  "name": "ORGANIX - একতা সংঘ",
+  "short_name": "ORGANIX",
+  "description": "ধনু মিয়ার বাপের বাড়ি একতা সংঘের সাংগঠনিক ব্যবস্থাপনা",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#173f35",
+  "icons": []
+}
